@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="LeaseLynx — Premium apartment living redefined. Discover curated residences with modern design, exceptional amenities, and effortless leasing." />
+  <title>LeaseLynx | Premium Apartment Living</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://images.unsplash.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2L28 9.5V22.5L16 30L4 22.5V9.5L16 2Z' fill='%23c4a574'/%3E%3C/svg%3E" />
+</head>
+<body>
+  <!-- Cursor glow -->
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#home" class="logo" aria-label="LeaseLynx home">
+        <span class="logo-mark">
+          <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <path d="M16 2L28 9.5V22.5L16 30L4 22.5V9.5L16 2Z" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M16 8L22 11.5V18.5L16 22L10 18.5V11.5L16 8Z" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="logo-text">Lease<span>Lynx</span></span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#residences" class="nav-link">Residences</a></li>
+        <li><a href="#amenities" class="nav-link">Amenities</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#neighborhoods" class="nav-link">Neighborhoods</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-sm btn-primary">Schedule Tour</a>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="hero-bg">
+        <img
+          src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=2400&q=80"
+          alt="Modern luxury apartment building exterior at dusk"
+          class="hero-image"
+          data-parallax
+        />
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="hero-content container">
+        <p class="hero-eyebrow reveal" data-reveal>Premium Apartment Living</p>
+        <h1 class="hero-title reveal" data-reveal>
+          <span class="line"><span>Where modern living</span></span>
+          <span class="line"><span>meets timeless design</span></span>
+        </h1>
+        <p class="hero-subtitle reveal" data-reveal>
+          Curated residences in the city's most desirable neighborhoods —
+          elevated amenities, thoughtful interiors, and leasing made effortless.
+        </p>
+        <div class="hero-cta reveal" data-reveal>
+          <a href="#residences" class="btn btn-primary btn-lg">
+            Explore Residences
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a href="#experience" class="btn btn-ghost btn-lg">Our Story</a>
+        </div>
+      </div>
+
+      <div class="hero-stats container reveal" data-reveal>
+        <div class="stat">
+          <span class="stat-value" data-count="120">0</span><span class="stat-suffix">+</span>
+          <span class="stat-label">Residences</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value" data-count="18">0</span>
+          <span class="stat-label">Neighborhoods</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value" data-count="98">0</span><span class="stat-suffix">%</span>
+          <span class="stat-label">Resident Satisfaction</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value" data-count="12">0</span>
+          <span class="stat-label">Years of Excellence</span>
+        </div>
+      </div>
+
+      <a href="#residences" class="scroll-indicator" aria-label="Scroll to residences">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </a>
+    </section>
+
+    <!-- Marquee -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Studio · One Bedroom · Two Bedroom · Penthouse · Loft · Townhome ·</span>
+        <span>Studio · One Bedroom · Two Bedroom · Penthouse · Loft · Townhome ·</span>
+      </div>
+    </div>
+
+    <!-- Residences -->
+    <section class="section residences" id="residences">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header-left reveal" data-reveal>
+            <p class="section-eyebrow">Featured Collection</p>
+            <h2 class="section-title">Exceptional residences,<br />thoughtfully selected</h2>
+          </div>
+          <p class="section-desc reveal" data-reveal>
+            From sun-drenched studios to expansive penthouses, every LeaseLynx home is designed for how you actually live — with light, space, and intention.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" data-reveal>
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="studio">Studio</button>
+          <button class="filter-btn" data-filter="1bed">1 Bedroom</button>
+          <button class="filter-btn" data-filter="2bed">2 Bedroom</button>
+          <button class="filter-btn" data-filter="penthouse">Penthouse</button>
+        </div>
+
+        <div class="property-grid" id="property-grid">
+          <!-- Property 1 -->
+          <article class="property-card reveal" data-reveal data-category="2bed" style="--i:0">
+            <div class="property-media">
+              <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1200&q=80" alt="Bright modern living room with floor-to-ceiling windows" loading="lazy" />
+              <div class="property-badge">Available Now</div>
+              <button class="property-fav" aria-label="Save residence">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+              </button>
+            </div>
+            <div class="property-body">
+              <div class="property-meta">
+                <span class="property-type">2 Bedroom</span>
+                <span class="property-size">1,140 sq ft</span>
+              </div>
+              <h3 class="property-name">The Horizon</h3>
+              <p class="property-location">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                Riverfront District
+              </p>
+              <div class="property-footer">
+                <p class="property-price">From <strong>$3,200</strong><span>/mo</span></p>
+                <a href="#contact" class="property-link">View Details →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Property 2 -->
+          <article class="property-card reveal" data-reveal data-category="1bed" style="--i:1">
+            <div class="property-media">
+              <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=1200&q=80" alt="Elegant one-bedroom apartment with contemporary furnishings" loading="lazy" />
+              <div class="property-badge">Popular</div>
+              <button class="property-fav" aria-label="Save residence">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+              </button>
+            </div>
+            <div class="property-body">
+              <div class="property-meta">
+                <span class="property-type">1 Bedroom</span>
+                <span class="property-size">780 sq ft</span>
+              </div>
+              <h3 class="property-name">Aether Loft</h3>
+              <p class="property-location">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                Arts Quarter
+              </p>
+              <div class="property-footer">
+                <p class="property-price">From <strong>$2,450</strong><span>/mo</span></p>
+                <a href="#contact" class="property-link">View Details →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Property 3 -->
+          <article class="property-card property-card--featured reveal" data-reveal data-category="penthouse" style="--i:2">
+            <div class="property-media">
+              <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1400&q=80" alt="Luxurious penthouse with panoramic city views" loading="lazy" />
+              <div class="property-badge property-badge--gold">Signature</div>
+              <button class="property-fav" aria-label="Save residence">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+              </button>
+            </div>
+            <div class="property-body">
+              <div class="property-meta">
+                <span class="property-type">Penthouse</span>
+                <span class="property-size">2,400 sq ft</span>
+              </div>
+              <h3 class="property-name">Skyline Penthouse</h3>
+              <p class="property-location">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                Financial District
+              </p>
+              <div class="property-footer">
+                <p class="property-price">From <strong>$8,900</strong><span>/mo</span></p>
+                <a href="#contact" class="property-link">View Details →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Property 4 -->
+          <article class="property-card reveal" data-reveal data-category="studio" style="--i:3">
+            <div class="property-media">
+              <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=80" alt="Compact modern studio apartment with smart design" loading="lazy" />
+              <div class="property-badge">Available Now</div>
+              <button class="property-fav" aria-label="Save residence">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+              </button>
+            </div>
+            <div class="property-body">
+              <div class="property-meta">
+                <span class="property-type">Studio</span>
+                <span class="property-size">520 sq ft</span>
+              </div>
+              <h3 class="property-name">Nexus Studio</h3>
+              <p class="property-location">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                University Heights
+              </p>
+              <div class="property-footer">
+                <p class="property-price">From <strong>$1,650</strong><span>/mo</span></p>
+                <a href="#contact" class="property-link">View Details →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Property 5 -->
+          <article class="property-card reveal" data-reveal data-category="2bed" style="--i:4">
+            <div class="property-media">
+              <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1200&q=80" alt="Spacious two-bedroom with open kitchen and dining" loading="lazy" />
+              <button class="property-fav" aria-label="Save residence">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+              </button>
+            </div>
+            <div class="property-body">
+              <div class="property-meta">
+                <span class="property-type">2 Bedroom</span>
+                <span class="property-size">1,320 sq ft</span>
+              </div>
+              <h3 class="property-name">The Willow</h3>
+              <p class="property-location">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                Garden District
+              </p>
+              <div class="property-footer">
+                <p class="property-price">From <strong>$3,750</strong><span>/mo</span></p>
+                <a href="#contact" class="property-link">View Details →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Property 6 -->
+          <article class="property-card reveal" data-reveal data-category="1bed" style="--i:5">
+            <div class="property-media">
+              <img src="https://images.unsplash.com/photo-1484154216822-a7126254319a?auto=format&fit=crop&w=1200&q=80" alt="Modern kitchen and living space with natural light" loading="lazy" />
+              <div class="property-badge">New Listing</div>
+              <button class="property-fav" aria-label="Save residence">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+              </button>
+            </div>
+            <div class="property-body">
+              <div class="property-meta">
+                <span class="property-type">1 Bedroom</span>
+                <span class="property-size">890 sq ft</span>
+              </div>
+              <h3 class="property-name">Lumen Residence</h3>
+              <p class="property-location">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                Harbor View
+              </p>
+              <div class="property-footer">
+                <p class="property-price">From <strong>$2,800</strong><span>/mo</span></p>
+                <a href="#contact" class="property-link">View Details →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="section-cta reveal" data-reveal>
+          <a href="#contact" class="btn btn-outline btn-lg">View All Residences</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience / About -->
+    <section class="section experience" id="experience">
+      <div class="container experience-grid">
+        <div class="experience-visual reveal" data-reveal>
+          <div class="experience-image-stack">
+            <div class="exp-img exp-img-1">
+              <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80" alt="Architectural interior with natural stone and wood" loading="lazy" />
+            </div>
+            <div class="exp-img exp-img-2">
+              <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=700&q=80" alt="Contemporary home exterior with clean lines" loading="lazy" />
+            </div>
+            <div class="exp-float-card">
+              <span class="exp-float-num">12+</span>
+              <span class="exp-float-label">Years crafting<br />exceptional homes</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="experience-content">
+          <p class="section-eyebrow reveal" data-reveal>The LeaseLynx Experience</p>
+          <h2 class="section-title reveal" data-reveal>Living elevated,<br />leasing simplified</h2>
+          <p class="experience-text reveal" data-reveal>
+            We believe a home should inspire — not just house. LeaseLynx curates residences where architecture, amenity, and service converge into something rare: effortless premium living.
+          </p>
+          <p class="experience-text reveal" data-reveal>
+            From your first virtual tour to move-in day and beyond, every touchpoint is designed with clarity, care, and quiet luxury.
+          </p>
+
+          <div class="experience-features">
+            <div class="exp-feature reveal" data-reveal>
+              <div class="exp-feature-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+              </div>
+              <div>
+                <h4>Curated Portfolio</h4>
+                <p>Hand-selected homes that meet our exacting standards for design and location.</p>
+              </div>
+            </div>
+            <div class="exp-feature reveal" data-reveal>
+              <div class="exp-feature-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </div>
+              <div>
+                <h4>Seamless Leasing</h4>
+                <p>Digital applications, virtual tours, and same-day responses — leasing without friction.</p>
+              </div>
+            </div>
+            <div class="exp-feature reveal" data-reveal>
+              <div class="exp-feature-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </div>
+              <div>
+                <h4>Resident Care</h4>
+                <p>24/7 concierge support and maintenance that treats every request with urgency.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Amenities -->
+    <section class="section amenities" id="amenities">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <p class="section-eyebrow reveal" data-reveal>Lifestyle Amenities</p>
+          <h2 class="section-title reveal" data-reveal">Everything you need,<br />nothing you don't</h2>
+          <p class="section-desc reveal" data-reveal>
+            Purpose-built spaces that extend your home — for work, wellness, and gathering.
+          </p>
+        </div>
+
+        <div class="amenities-grid">
+          <article class="amenity-card amenity-card--large reveal" data-reveal style="--i:0">
+            <img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?auto=format&fit=crop&w=1200&q=80" alt="Luxury fitness center with modern equipment" loading="lazy" />
+            <div class="amenity-overlay">
+              <span class="amenity-num">01</span>
+              <h3>Fitness & Wellness</h3>
+              <p>State-of-the-art gym, yoga studio, and recovery lounge open 24/7.</p>
+            </div>
+          </article>
+
+          <article class="amenity-card reveal" data-reveal style="--i:1">
+            <img src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=crop&w=800&q=80" alt="Rooftop terrace with city skyline views" loading="lazy" />
+            <div class="amenity-overlay">
+              <span class="amenity-num">02</span>
+              <h3>Rooftop Terraces</h3>
+              <p>Skyline lounges with fire pits and outdoor kitchens.</p>
+            </div>
+          </article>
+
+          <article class="amenity-card reveal" data-reveal style="--i:2">
+            <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80" alt="Modern co-working lounge with natural light" loading="lazy" />
+            <div class="amenity-overlay">
+              <span class="amenity-num">03</span>
+              <h3>Work Lounges</h3>
+              <p>Private pods and collaborative spaces with fiber internet.</p>
+            </div>
+          </article>
+
+          <article class="amenity-card reveal" data-reveal style="--i:3">
+            <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=800&q=80" alt="Spa-like pool area with elegant design" loading="lazy" />
+            <div class="amenity-overlay">
+              <span class="amenity-num">04</span>
+              <h3>Pool & Spa</h3>
+              <p>Heated pool, hot tub, and cabana-style daybeds.</p>
+            </div>
+          </article>
+
+          <article class="amenity-card amenity-card--wide reveal" data-reveal style="--i:4">
+            <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1400&q=80" alt="Elegant resident lounge with designer furniture" loading="lazy" />
+            <div class="amenity-overlay">
+              <span class="amenity-num">05</span>
+              <h3>Resident Lounges</h3>
+              <p>Designed gathering spaces for entertaining, reading, and unwinding — always open to residents.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Neighborhoods -->
+    <section class="section neighborhoods" id="neighborhoods">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header-left reveal" data-reveal>
+            <p class="section-eyebrow">Locations</p>
+            <h2 class="section-title">Neighborhoods that<br />define the city</h2>
+          </div>
+          <p class="section-desc reveal" data-reveal>
+            Each community is rooted in a distinct character — from waterfront calm to downtown energy.
+          </p>
+        </div>
+
+        <div class="neighborhood-slider" id="neighborhood-slider">
+          <article class="hood-card reveal" data-reveal style="--i:0">
+            <div class="hood-media">
+              <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=1000&q=80" alt="Urban city skyline at golden hour" loading="lazy" />
+            </div>
+            <div class="hood-body">
+              <span class="hood-count">24 Homes</span>
+              <h3>Riverfront District</h3>
+              <p>Waterfront walks, boutique dining, and residences with unobstructed river views.</p>
+              <a href="#contact" class="hood-link">Explore →</a>
+            </div>
+          </article>
+
+          <article class="hood-card reveal" data-reveal style="--i:1">
+            <div class="hood-media">
+              <img src="https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=1000&q=80" alt="Vibrant arts district street at night" loading="lazy" />
+            </div>
+            <div class="hood-body">
+              <span class="hood-count">18 Homes</span>
+              <h3>Arts Quarter</h3>
+              <p>Galleries, independent cafés, and creative energy on every block.</p>
+              <a href="#contact" class="hood-link">Explore →</a>
+            </div>
+          </article>
+
+          <article class="hood-card reveal" data-reveal style="--i:2">
+            <div class="hood-media">
+              <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=1000&q=80" alt="Downtown financial district skyline" loading="lazy" />
+            </div>
+            <div class="hood-body">
+              <span class="hood-count">32 Homes</span>
+              <h3>Financial District</h3>
+              <p>Iconic skyline living steps from the city's commercial core.</p>
+              <a href="#contact" class="hood-link">Explore →</a>
+            </div>
+          </article>
+
+          <article class="hood-card reveal" data-reveal style="--i:3">
+            <div class="hood-media">
+              <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=1000&q=80" alt="Leafy residential neighborhood with parks" loading="lazy" />
+            </div>
+            <div class="hood-body">
+              <span class="hood-count">16 Homes</span>
+              <h3>Garden District</h3>
+              <p>Tree-lined streets, parks, and a quieter pace minutes from downtown.</p>
+              <a href="#contact" class="hood-link">Explore →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section testimonials" id="testimonials">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <p class="section-eyebrow reveal" data-reveal>Resident Voices</p>
+          <h2 class="section-title reveal" data-reveal">Homes people love<br />to come back to</h2>
+        </div>
+
+        <div class="testimonial-grid">
+          <blockquote class="testimonial-card reveal" data-reveal style="--i:0">
+            <div class="testimonial-stars" aria-hidden="true">★★★★★</div>
+            <p>"Moving into The Horizon was seamless. The finishes are beautiful, the amenities are genuinely useful, and the team treats you like a person — not a unit number."</p>
+            <footer>
+              <div class="testimonial-avatar">
+                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=150&q=80" alt="" loading="lazy" />
+              </div>
+              <div>
+                <cite>Sarah Chen</cite>
+                <span>Resident, The Horizon · 2 years</span>
+              </div>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card testimonial-card--featured reveal" data-reveal style="--i:1">
+            <div class="testimonial-stars" aria-hidden="true">★★★★★</div>
+            <p>"LeaseLynx made finding a home feel curated instead of chaotic. Virtual tours, clear pricing, and a penthouse that still takes my breath away every evening."</p>
+            <footer>
+              <div class="testimonial-avatar">
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&q=80" alt="" loading="lazy" />
+              </div>
+              <div>
+                <cite>Marcus Rivera</cite>
+                <span>Resident, Skyline Penthouse · 1 year</span>
+              </div>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card reveal" data-reveal style="--i:2">
+            <div class="testimonial-stars" aria-hidden="true">★★★★★</div>
+            <p>"The co-working lounge alone justified the move. I've never felt more productive — or more at home — in a rental. Maintenance responds same day. Always."</p>
+            <footer>
+              <div class="testimonial-avatar">
+                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=150&q=80" alt="" loading="lazy" />
+              </div>
+              <div>
+                <cite>Priya Patel</cite>
+                <span>Resident, Aether Loft · 3 years</span>
+              </div>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Banner -->
+    <section class="cta-banner">
+      <div class="cta-bg">
+        <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=2400&q=80" alt="Luxurious modern interior living space" loading="lazy" />
+        <div class="cta-overlay"></div>
+      </div>
+      <div class="container cta-content reveal" data-reveal>
+        <p class="section-eyebrow">Begin Your Search</p>
+        <h2 class="cta-title">Your next home is<br />waiting to be found</h2>
+        <p class="cta-text">Schedule a private tour — in person or virtual — and experience LeaseLynx living firsthand.</p>
+        <div class="cta-actions">
+          <a href="#contact" class="btn btn-primary btn-lg">Schedule a Tour</a>
+          <a href="tel:+18005551234" class="btn btn-ghost btn-lg">Call (800) 555-1234</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <p class="section-eyebrow reveal" data-reveal>Get in Touch</p>
+          <h2 class="section-title reveal" data-reveal">Let's find your<br />perfect residence</h2>
+          <p class="contact-lead reveal" data-reveal>
+            Tell us what you're looking for. Our leasing specialists respond within a few hours — often sooner.
+          </p>
+
+          <ul class="contact-details reveal" data-reveal>
+            <li>
+              <span class="contact-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </span>
+              <div>
+                <strong>Phone</strong>
+                <a href="tel:+18005551234">(800) 555-1234</a>
+              </div>
+            </li>
+            <li>
+              <span class="contact-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </span>
+              <div>
+                <strong>Email</strong>
+                <a href="mailto:hello@leaselynx.com">hello@leaselynx.com</a>
+              </div>
+            </li>
+            <li>
+              <span class="contact-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </span>
+              <div>
+                <strong>Leasing Office</strong>
+                <span>1200 Skyline Avenue, Suite 400</span>
+              </div>
+            </li>
+            <li>
+              <span class="contact-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </span>
+              <div>
+                <strong>Hours</strong>
+                <span>Mon–Sat 9am–7pm · Sun 11am–5pm</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="contact-form-wrap reveal" data-reveal>
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" placeholder="Alex Morgan" autocomplete="name" required aria-describedby="name-error" />
+                <span class="field-error" id="name-error" role="alert"></span>
+              </div>
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="alex@email.com" autocomplete="email" required aria-describedby="email-error" />
+                <span class="field-error" id="email-error" role="alert"></span>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="phone">Phone</label>
+                <input type="tel" id="phone" name="phone" placeholder="(555) 000-0000" autocomplete="tel" />
+              </div>
+              <div class="form-group">
+                <label for="interest">I'm interested in</label>
+                <div class="select-wrap">
+                  <select id="interest" name="interest">
+                    <option value="" disabled selected>Select a type</option>
+                    <option value="studio">Studio</option>
+                    <option value="1bed">1 Bedroom</option>
+                    <option value="2bed">2 Bedroom</option>
+                    <option value="penthouse">Penthouse</option>
+                    <option value="tour">Private Tour</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Tell us about your ideal home, move-in date, or questions..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-lg btn-full" id="contact-submit">
+              <span class="btn-label">Send Inquiry</span>
+              <svg class="btn-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </button>
+            <p class="form-note">We'll never share your information. Response within 4 business hours.</p>
+          </form>
+
+          <div class="form-success" id="form-success" hidden aria-live="polite">
+            <div class="form-success-inner">
+              <div class="form-success-icon" aria-hidden="true">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+              </div>
+              <h3>Inquiry sent</h3>
+              <p>Thank you! A leasing specialist will be in touch shortly.</p>
+              <button type="button" class="btn btn-outline btn-sm" id="form-reset-btn">Send another message</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#home" class="logo">
+            <span class="logo-mark">
+              <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                <path d="M16 2L28 9.5V22.5L16 30L4 22.5V9.5L16 2Z" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M16 8L22 11.5V18.5L16 22L10 18.5V11.5L16 8Z" fill="currentColor"/>
+              </svg>
+            </span>
+            <span class="logo-text">Lease<span>Lynx</span></span>
+          </a>
+          <p>Premium apartment living, redefined. Curated residences in the neighborhoods that matter.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Instagram" class="social-link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="#" aria-label="LinkedIn" class="social-link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+            <a href="#" aria-label="Twitter" class="social-link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-cols">
+          <div class="footer-col">
+            <h4>Explore</h4>
+            <ul>
+              <li><a href="#residences">Residences</a></li>
+              <li><a href="#amenities">Amenities</a></li>
+              <li><a href="#neighborhoods">Neighborhoods</a></li>
+              <li><a href="#experience">Our Story</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Residents</h4>
+            <ul>
+              <li><a href="#contact">Pay Rent</a></li>
+              <li><a href="#contact">Maintenance</a></li>
+              <li><a href="#contact">Resident Portal</a></li>
+              <li><a href="#contact">Refer a Friend</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Company</h4>
+            <ul>
+              <li><a href="#experience">About</a></li>
+              <li><a href="#contact">Careers</a></li>
+              <li><a href="#contact">Press</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 LeaseLynx. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Accessibility</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
